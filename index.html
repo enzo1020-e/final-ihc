@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Conecta Empleo - Estudiantes</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="app">
+
+    <!-- 1. Encabezado -->
+    <header class="header">
+      <div class="brand">
+        <div class="logo" aria-hidden="true">CE</div>
+        <h1>Ofertas para ti</h1>
+      </div>
+      <div class="header-icons">
+        <button class="icon-btn" aria-label="Notificaciones">🔔</button>
+        <button class="icon-btn" aria-label="Mi perfil">👤</button>
+      </div>
+    </header>
+
+    <main>
+      <!-- 2. Título + estado -->
+      <section class="intro">
+        <h2>Hola, Ana</h2>
+        <p class="estado">Tienes 2 postulaciones en revisión ✓</p>
+      </section>
+
+      <!-- 3. Buscador + chips -->
+      <section class="buscador">
+        <label for="buscar" class="oculto">Buscar puesto</label>
+        <input type="search" id="buscar" placeholder="🔍 Buscar puesto...">
+        <div class="chips">
+          <button class="chip activo">Prácticas</button>
+          <button class="chip">Remoto</button>
+          <button class="chip">S/ 2000</button>
+        </div>
+      </section>
+
+      <!-- 4. Contenido: ofertas -->
+      <section class="contenido">
+        <article class="card">
+          <h3>Practicante de Analítica · Empresa Andina</h3>
+          <p class="meta">S/ 1800 · Remoto · Cierra en 3 días</p>
+          <ul class="requisitos">
+            <li class="ok">✓ Estudiante de últimos ciclos</li>
+            <li class="ok">✓ Excel intermedio</li>
+            <li class="ok">✓ Disponibilidad 6 horas</li>
+          </ul>
+          <div class="card-acciones">
+            <button class="guardar" aria-label="Guardar oferta">♡</button>
+            <button class="btn btn-postular">Postular</button>
+          </div>
+        </article>
+
+        <article class="card">
+          <h3>Asistente de Marketing Jr · Grupo Sol</h3>
+          <p class="meta">S/ 2200 · Híbrido · Cierra en 7 días</p>
+          <ul class="requisitos">
+            <li class="ok">✓ Egresado de Marketing</li>
+            <li class="ok">✓ Manejo de redes sociales</li>
+            <li class="no">✗ Inglés avanzado</li>
+          </ul>
+          <div class="card-acciones">
+            <button class="guardar" aria-label="Guardar oferta">♡</button>
+            <button class="btn" disabled>Postular</button>
+          </div>
+          <p class="aviso">Te falta un requisito indispensable: Inglés avanzado.</p>
+        </article>
+      </section>
+
+      <!-- 5. Caja de IA -->
+      <section class="ia-box" aria-label="Recomendación de inteligencia artificial">
+        <p class="ia-tag">✦ Sugerido por IA</p>
+        <p>"Practicante de Analítica" tiene <strong>92 % de coincidencia</strong> con tu perfil.</p>
+        <p class="ia-explicacion oculto">
+          Te lo recomendamos porque coincide con tu carrera, tu rango salarial y tu preferencia por trabajo remoto.
+          Puedes cambiar estos criterios en tu perfil.
+        </p>
+        <div class="ia-botones">
+          <button class="btn-porque">¿Por qué?</button>
+          <button class="btn-aceptar">Aceptar</button>
+          <button class="btn-descartar">Descartar</button>
+        </div>
+      </section>
+    </main>
+
+    <!-- 6. Barra inferior -->
+    <nav class="bottom-nav" aria-label="Navegación principal">
+      <a href="index.html" class="activo"><span>🎓</span>Estudiantes</a>
+      <a href="segmento2.html"><span>🔄</span>Cambio de sector</a>
+      <a href="segmento3.html"><span>♿</span>Accesible</a>
+    </nav>
+
+  </div>
+  <script src="js/main.js"></script>
+</body>
+</html>

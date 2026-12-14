@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Conecta Empleo - Modo accesible</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="app">
+
+    <!-- 1. Encabezado -->
+    <header class="header">
+      <div class="brand">
+        <div class="logo" aria-hidden="true">CE</div>
+        <h1>Mis postulaciones</h1>
+      </div>
+    </header>
+
+    <!-- Controles de accesibilidad (dar control) -->
+    <div class="a11y-bar">
+      <button id="letra-mas" aria-label="Aumentar tamaño de letra">A+</button>
+      <button id="letra-menos" aria-label="Reducir tamaño de letra">A−</button>
+      <button id="contraste">Alto contraste</button>
+    </div>
+
+    <main>
+      <!-- 2. Título + estado -->
+      <section class="intro">
+        <h2>Hola, Rosa</h2>
+        <p class="confirmacion">Tu postulación fue enviada ✓</p>
+      </section>
+
+      <!-- 3. Buscador simple -->
+      <section class="buscador">
+        <label for="buscar" class="oculto">Buscar trabajo</label>
+        <input type="search" id="buscar" placeholder="🔍 Buscar trabajo">
+        <div class="chips">
+          <button class="chip">Cerca de mí</button>
+          <button class="chip">Medio tiempo</button>
+          <button class="chip">Sin experiencia</button>
+        </div>
+      </section>
+
+      <!-- 4. Contenido: línea de tiempo -->
+      <section class="contenido">
+        <article class="card">
+          <h3>Auxiliar de Almacén · Tiendas Lima</h3>
+          <p class="meta">Estado de tu postulación</p>
+          <ol class="timeline">
+            <li class="hecho">Enviada</li>
+            <li class="actual">En revisión</li>
+            <li>Entrevista</li>
+            <li>Resultado</li>
+          </ol>
+        </article>
+
+        <button class="btn-secundario" id="btn-privacidad">🔒 ¿Quién ve mis documentos?</button>
+      </section>
+
+      <!-- 5. Caja de IA: asistente de voz -->
+      <section class="ia-box" aria-label="Asistente de voz">
+        <p class="ia-tag">✦ Asistente de voz con IA</p>
+        <button class="mic" id="mic">🎤 Hablar con el asistente</button>
+        <p class="ia-explicacion" id="estado-voz" aria-live="polite">Toca el botón y pregunta por tu postulación.</p>
+        <div class="ia-botones">
+          <button id="repetir-voz" onclick="document.getElementById('mic').click()">Repetir</button>
+          <button id="cancelar-voz">Cancelar</button>
+        </div>
+      </section>
+    </main>
+
+    <!-- 6. Barra inferior -->
+    <nav class="bottom-nav" aria-label="Navegación principal">
+      <a href="index.html"><span>🎓</span>Estudiantes</a>
+      <a href="segmento2.html"><span>🔄</span>Cambio de sector</a>
+      <a href="segmento3.html" class="activo"><span>♿</span>Accesible</a>
+    </nav>
+
+  </div>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Conecta Empleo - Cambio de sector</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="app">
+
+    <!-- 1. Encabezado -->
+    <header class="header">
+      <div class="brand">
+        <div class="logo" aria-hidden="true">CE</div>
+        <h1>Compara y cambia de sector</h1>
+      </div>
+      <div class="header-icons">
+        <button class="icon-btn" aria-label="Mi perfil">👤</button>
+      </div>
+    </header>
+
+    <main>
+      <!-- 2. Título + estado -->
+      <section class="intro">
+        <h2>Hola, Carlos</h2>
+        <p class="estado">Estás comparando 3 ofertas · Ruta de capacitación al 40 %</p>
+      </section>
+
+      <!-- 3. Buscador + chips -->
+      <section class="buscador">
+        <label for="buscar" class="oculto">Buscar sector</label>
+        <input type="search" id="buscar" placeholder="🔍 Buscar sector o habilidad...">
+        <div class="chips">
+          <button class="chip">Ventas</button>
+          <button class="chip activo">Tecnología</button>
+          <button class="chip">Híbrido</button>
+        </div>
+      </section>
+
+      <!-- 4. Contenido: comparador + capacitación -->
+      <section class="contenido">
+        <article class="card">
+          <h3>Comparador de ofertas</h3>
+          <div class="tabla-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Criterio</th>
+                  <th>Customer Success</th>
+                  <th>Ejecutivo Comercial</th>
+                  <th>Analista CRM</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td>Sueldo</td><td>S/ 3500</td><td>S/ 3000</td><td>S/ 3800</td></tr>
+                <tr><td>Modalidad</td><td>Híbrido</td><td>Presencial</td><td>Remoto</td></tr>
+                <tr><td>Ubicación</td><td>Miraflores</td><td>San Isidro</td><td>—</td></tr>
+                <tr><td>Beneficios</td><td>EPS, bono</td><td>Comisiones</td><td>EPS, cursos</td></tr>
+                <tr><td>Crecimiento</td><td>Alto</td><td>Medio</td><td>Alto</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </article>
+
+        <article class="card">
+          <h3>Tu ruta de capacitación</h3>
+          <p class="meta">Para pasar de Ventas a Tecnología te faltan 2 competencias.</p>
+          <ul class="requisitos">
+            <li class="ok">✓ Curso de CRM (completado)</li>
+            <li class="no">✗ Certificación en Atención al Cliente Digital</li>
+            <li class="no">✗ Mentoría con un Customer Success Manager</li>
+          </ul>
+          <div class="progreso" aria-label="Progreso 40 por ciento"><div style="width: 40%"></div></div>
+          <p class="meta" style="margin-top: 6px;">40 % completado</p>
+        </article>
+      </section>
+
+      <!-- 5. Caja de IA: chatbot -->
+      <section class="ia-box" aria-label="Asistente de inteligencia artificial">
+        <p class="ia-tag">✦ Sugerido por IA · Asistente de carrera</p>
+        <p>"Con tu experiencia en ventas podrías ir a <strong>Customer Success</strong>: ya tienes 3 de 5 habilidades que piden."</p>
+        <p class="ia-explicacion oculto">
+          Analicé tu CV: negociación, atención al cliente y manejo de metas son habilidades transferibles.
+          Es una sugerencia; tú decides si la agregas a tu búsqueda.
+        </p>
+        <div class="ia-botones">
+          <button class="btn-porque">¿Por qué?</button>
+          <button class="btn-aceptar">Aceptar</button>
+          <button class="btn-descartar">Descartar</button>
+        </div>
+      </section>
+    </main>
+
+    <!-- 6. Barra inferior -->
+    <nav class="bottom-nav" aria-label="Navegación principal">
+      <a href="index.html"><span>🎓</span>Estudiantes</a>
+      <a href="segmento2.html" class="activo"><span>🔄</span>Cambio de sector</a>
+      <a href="segmento3.html"><span>♿</span>Accesible</a>
+    </nav>
+
+  </div>
+  <script src="js/main.js"></script>
+</body>
+</html>

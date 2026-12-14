@@ -1,0 +1,418 @@
+/* ===== Conecta Empleo - estilos compartidos ===== */
+/* Paleta 60-30-10 */
+:root {
+  --dominante: #f5f7fa;   /* 60 % fondo */
+  --secundario: #1e3a5f;  /* 30 % encabezado y barra */
+  --acento: #22a06b;      /* 10 % botones principales */
+  --texto: #222222;
+  --borde: #d0d7e2;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #e9edf3;
+  color: var(--texto);
+  font-size: 16px;
+}
+
+/* Contenedor tipo celular, centrado en computadora */
+.app {
+  max-width: 480px;
+  min-height: 100vh;
+  margin: 0 auto;
+  background-color: var(--dominante);
+  padding-bottom: 90px; /* espacio para la barra inferior */
+}
+
+/* ===== 1. Encabezado ===== */
+.header {
+  background-color: var(--secundario);
+  color: white;
+  padding: 14px 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo {
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  background-color: white;
+  color: var(--secundario);
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.header h1 {
+  font-size: 18px;
+}
+
+.header-icons {
+  display: flex;
+  gap: 8px;
+}
+
+.icon-btn {
+  background: white;
+  border: none;
+  border-radius: 50%;
+  width: 36px;
+  height: 36px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+/* Botones de accesibilidad (pantalla 3) */
+.a11y-bar {
+  display: flex;
+  gap: 8px;
+  padding: 10px 18px;
+  background-color: white;
+  border-bottom: 1px solid var(--borde);
+}
+
+.a11y-bar button {
+  flex: 1;
+  padding: 10px;
+  font-size: 15px;
+  font-weight: bold;
+  border: 2px solid var(--secundario);
+  background: white;
+  color: var(--secundario);
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* ===== 2. Título + estado ===== */
+.intro {
+  padding: 20px 18px 10px;
+}
+
+.intro h2 {
+  font-size: 26px;
+  margin-bottom: 6px;
+}
+
+.estado {
+  color: #444;
+}
+
+/* ===== 3. Buscador + chips ===== */
+.buscador {
+  padding: 10px 18px;
+}
+
+.buscador input {
+  width: 100%;
+  padding: 12px 16px;
+  border: 2px solid var(--borde);
+  border-radius: 24px;
+  font-size: 15px;
+}
+
+.chips {
+  display: flex;
+  gap: 8px;
+  margin-top: 10px;
+  flex-wrap: wrap;
+}
+
+.chip {
+  padding: 8px 14px;
+  border: 2px solid var(--secundario);
+  border-radius: 20px;
+  background: white;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.chip.activo {
+  background: var(--secundario);
+  color: white;
+}
+
+/* ===== 4. Contenido ===== */
+.contenido {
+  padding: 10px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.card {
+  background: white;
+  border: 1px solid var(--borde);
+  border-radius: 12px;
+  padding: 16px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+}
+
+.card h3 {
+  font-size: 17px;
+  margin-bottom: 4px;
+}
+
+.meta {
+  color: #555;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.requisitos {
+  list-style: none;
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+
+.ok { color: #1a7f52; }
+.no { color: #c0392b; }
+
+.card-acciones {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.guardar {
+  background: none;
+  border: none;
+  font-size: 26px;
+  cursor: pointer;
+  color: #c0392b;
+}
+
+.btn {
+  background-color: var(--acento);
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 24px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.btn:disabled {
+  background-color: #b5bcc6;
+  cursor: not-allowed;
+}
+
+.aviso {
+  font-size: 13px;
+  color: #c0392b;
+  margin-top: 8px;
+}
+
+/* Tabla comparativa (pantalla 2) */
+.tabla-wrap {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+  min-width: 420px;
+}
+
+th, td {
+  border: 1px solid var(--borde);
+  padding: 8px;
+  text-align: left;
+}
+
+th {
+  background-color: var(--secundario);
+  color: white;
+}
+
+.progreso {
+  background: #dfe5ee;
+  border-radius: 10px;
+  height: 14px;
+  overflow: hidden;
+  margin-top: 8px;
+}
+
+.progreso div {
+  background: var(--acento);
+  height: 100%;
+}
+
+/* Línea de tiempo (pantalla 3) */
+.timeline {
+  list-style: none;
+}
+
+.timeline li {
+  padding: 14px 14px 14px 44px;
+  position: relative;
+  font-size: 18px;
+  border-left: 4px solid var(--borde);
+  margin-left: 14px;
+}
+
+.timeline li::before {
+  content: "";
+  position: absolute;
+  left: -14px;
+  top: 14px;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: var(--borde);
+}
+
+.timeline li.hecho::before { background: var(--acento); }
+.timeline li.actual { font-weight: bold; }
+.timeline li.actual::before { background: var(--secundario); }
+
+.confirmacion {
+  background: #e3f5ec;
+  border: 2px solid var(--acento);
+  border-radius: 12px;
+  padding: 14px;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.btn-secundario {
+  background: white;
+  color: var(--secundario);
+  border: 2px solid var(--secundario);
+  padding: 12px;
+  border-radius: 10px;
+  font-size: 16px;
+  width: 100%;
+  cursor: pointer;
+}
+
+/* ===== 5. Caja de IA ===== */
+.ia-box {
+  margin: 14px 18px;
+  padding: 16px;
+  border: 2px dashed var(--secundario);
+  border-radius: 12px;
+  background: white;
+}
+
+.ia-tag {
+  font-weight: bold;
+  color: var(--secundario);
+  margin-bottom: 6px;
+}
+
+.ia-botones {
+  display: flex;
+  gap: 8px;
+  margin-top: 12px;
+  flex-wrap: wrap;
+}
+
+.ia-botones button {
+  flex: 1;
+  padding: 10px;
+  border-radius: 20px;
+  border: 2px solid var(--secundario);
+  background: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.ia-explicacion {
+  margin-top: 10px;
+  font-size: 14px;
+  color: #444;
+}
+
+.mic {
+  width: 100%;
+  padding: 18px;
+  font-size: 20px;
+  border-radius: 14px;
+  border: none;
+  background: var(--acento);
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.oculto {
+  display: none;
+}
+
+/* Mensaje flotante (feedback) */
+.toast {
+  position: fixed;
+  bottom: 100px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #222;
+  color: white;
+  padding: 12px 20px;
+  border-radius: 20px;
+  font-size: 15px;
+}
+
+/* ===== 6. Barra inferior ===== */
+.bottom-nav {
+  position: fixed;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+  max-width: 480px;
+  background-color: var(--secundario);
+  display: flex;
+  justify-content: space-around;
+  padding: 10px 0;
+}
+
+.bottom-nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 13px;
+  text-align: center;
+  padding: 6px 10px;
+  border-radius: 8px;
+}
+
+.bottom-nav a span {
+  display: block;
+  font-size: 20px;
+}
+
+.bottom-nav a.activo {
+  background-color: rgba(255, 255, 255, 0.2);
+  font-weight: bold;
+}
+
+/* ===== Modo alto contraste (pantalla 3) ===== */
+body.alto-contraste .app,
+body.alto-contraste .card,
+body.alto-contraste .ia-box,
+body.alto-contraste .a11y-bar {
+  background: black;
+  color: yellow;
+}
+
+body.alto-contraste .estado,
+body.alto-contraste .meta {
+  color: yellow;
+}
